@@ -7,7 +7,7 @@
 <p align="center">
 <a href="https://hub.docker.com/r/layer5/kanvas-docker-extension" alt="Docker pulls">
   <img src="https://img.shields.io/docker/pulls/layer5/kanvas.svg" /></a>
-<a href="https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+archived%3Afalse+org%meshery-extensions+org%layer5io+org%layer5labs+label%3A%22help+wanted%22+" alt="GitHub issues by-label">
+<a href="https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+archived%3Afalse+%28org%3Ameshery-extensions+OR+org%3Alayer5io+OR+org%3Alayer5labs+OR+org%3Ablowhorn-ai%29+label%3A%22help+wanted%22" alt="GitHub issues by-label">
   <img src="https://img.shields.io/github/issues/layer5io/layer5/help%20wanted.svg?color=informational" /></a>
 <a href="https://github.com/layer5io/layer5/blob/master/LICENSE" alt="LICENSE">
   <img src="https://img.shields.io/github/license/layer5io/layer5?color=brightgreen" /></a>
